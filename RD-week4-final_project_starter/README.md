@@ -1,16 +1,14 @@
-# Discover Vietnam – Final Project Showcase
+# Discover Vietnam – Responsive Website Showcase
 
 ## 1. Project Description
 
 Discover Vietnam is a responsive website showcasing beautiful landscapes and tourist destinations in Vietnam.
 
-The website introduces nine destinations through images and captions. It was created as the final project for the Advanced Styling with Responsive Design course.
+The website features a photo gallery with images and captions. It was created as the final project for the Advanced Styling with Responsive Design course.
 
 ## 2. Live Website
 
-**Website Link:**
-
-https://251060103918-cmyk.github.io/WD4E-Advanced_Styling_with_Responsive_Design/RD-week4-final_project_starter/
+[Visit Discover Vietnam](https://251060103918-cmyk.github.io/WD4E-Advanced_Styling_with_Responsive_Design/RD-week4-final_project_starter/)
 
 ## 3. Responsive Design
 
@@ -36,30 +34,28 @@ The website adapts to different screen sizes using CSS Grid and media queries.
 
 The website was checked using the W3C Nu HTML Checker.
 
-**Result:** No errors or warnings were detected.
+**Validation Result: 0 errors and 0 warnings.**
 
 ![W3C Validator Results](screenshots/validator.png)
 
 ## 5. CSS Styling
 
-The website uses CSS to create its layout, styling, and responsive behavior.
-
-CSS techniques used:
+The website is styled using CSS, including:
 
 - CSS Grid
 - Media Queries
-- Responsive design
+- Responsive layouts
 - Image styling
 - Background and text styling
 - Layout adjustments for different screen sizes
 
-**Stylesheet:** [View style.css](css/style.css)
+**Stylesheet:** [View CSS file](css/style.css)
 
 ## 6. Four Additional Features
 
 ### Feature 1 – Tablet Layout
 
-At screen widths of 772px and above, the website changes to a two-column grid layout. The figures become circular.
+At screen widths of 772px and above, the website changes to a two-column grid layout. Figures become circular.
 
 ### Feature 2 – Large Screen Layout
 
@@ -77,12 +73,13 @@ The website supports dark color schemes. Backgrounds become darker, text becomes
 
 The website was tested using the WAVE Web Accessibility Evaluation Tool.
 
-**Results:**
+**Results shown in the WAVE report:**
 
 - 0 Errors
 - 0 Contrast Errors
 - 0 Alerts
 - 21 Features
+- 4 Structure
 - AIM Score: 10/10
 
 ![WAVE Accessibility Results](screenshots/wave.png)
@@ -101,5 +98,3 @@ The website was tested using the WAVE Web Accessibility Evaluation Tool.
 ## 9. Conclusion
 
 This project demonstrates responsive web design across mobile, tablet, and large-screen devices. It also includes CSS styling, media queries, reduced motion support, dark mode, and accessibility testing.
-
-The project was checked using the W3C HTML Validator and WAVE accessibility evaluation tool.
