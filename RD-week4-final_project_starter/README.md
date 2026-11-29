@@ -1,54 +1,19 @@
+# Discover Vietnam – Final Project Showcase
 
-# Discover Vietnam – Responsive Website
+## 1. Project Website
 
-## Project Description
+**Live Website:**  
+https://251060103918-cmyk.github.io/WD4E-Advanced_Styling_with_Responsive_Design/RD-week4-final_project_starter/
 
-Discover Vietnam is a responsive website showcasing beautiful destinations, famous landmarks, and natural scenery across Vietnam. The website provides a user-friendly experience on mobile phones, tablets, and large screens.
+Discover Vietnam is a responsive website showcasing beautiful landscapes and tourist destinations in Vietnam. The website was created as the final project for the Advanced Styling with Responsive Design course.
 
-## Website Link
+## 2. Responsive Design
 
-[Visit Discover Vietnam](https://251060103918-cmyk.github.io/WD4E-Advanced_Styling_with_Responsive_Design/RD-week4-final_project_starter/)
+The website adapts to different screen sizes:
 
-## Responsive Design
-
-The website supports three different screen sizes using a mobile-first approach.
-
-- **Mobile View:** A single-column grid with a 10px gap.
-- **Tablet View (772px and above):** A two-column grid with circular figures. The last figure spans both columns.
-- **Large Screen View (992px and above):** Every third figure spans both columns, and figures have no rounded corners.
-
-## Four Additional Features
-
-### 1. Tablet Layout
-
-At 772px, the layout changes to two columns. Figures become circular, and the last figure spans both columns.
-
-### 2. Large Screen Layout
-
-At 992px, every third figure spans both columns. Rounded corners are removed from all figures.
-
-### 3. Reduced Motion Accessibility
-
-The website respects the user's reduced-motion preference and removes smooth scrolling when reduced motion is enabled.
-
-### 4. Dark Mode
-
-The website supports the user's dark color scheme preference with darker figure backgrounds, lighter text, and adjusted border colors.
-
-## CSS Styling
-
-The website uses CSS to create a responsive and accessible layout.
-
-- Mobile-first design
-- CSS Grid
-- Responsive media queries
-- Responsive images
-- Reduced-motion support
-- Light and dark color schemes
-
-[View CSS file](https://github.com/251060103918-cmyk/WD4E-Advanced_Styling_with_Responsive_Design/blob/main/RD-week4-final_project_starter/css/style.css)
-
-## Screenshots
+- **Mobile:** One-column layout.
+- **Tablet (772px and above):** Two-column layout with circular images.
+- **Large screen (992px and above):** Responsive grid layout with larger figures.
 
 ### Mobile View
 
@@ -62,16 +27,58 @@ The website uses CSS to create a responsive and accessible layout.
 
 ![Large Screen View](screenshots/desktop.png)
 
-## Validation
+## 3. W3C HTML Validation
 
-### W3C HTML Validator
+The HTML page was checked using the W3C Markup Validation Service.
 
-The HTML code is checked using the W3C Markup Validation Service.
+Validation evidence:
 
-![W3C Validator Results](screenshots/validator.png)
+![W3C Validation](screenshots/validator.png)
 
-### WAVE Accessibility Evaluation
+## 4. CSS Styling
 
-The website is checked using WAVE to review accessibility and color contrast.
+The website is styled using CSS, including:
 
-![WAVE Results](screenshots/wave.png)
+- CSS Grid
+- Media Queries
+- Responsive layouts
+- Image styling
+- Background and text styling
+
+**CSS File:**  
+[View style.css](css/style.css)
+
+## 5. Four Additional Features
+
+### Feature 1 – Tablet Layout
+At 772px and above, the website changes to a two-column grid layout and figures become circular.
+
+### Feature 2 – Large Screen Layout
+At 992px and above, the layout adjusts for larger screens. Every third figure spans two columns and rounded corners are removed.
+
+### Feature 3 – Reduced Motion
+The website supports the `prefers-reduced-motion` setting to reduce motion for users who prefer reduced animation.
+
+### Feature 4 – Dark Mode
+The website supports dark color schemes with darker backgrounds, lighter text, and adjusted borders for better readability.
+
+## 6. Accessibility Testing
+
+The website was checked using the WAVE accessibility evaluation tool.
+
+WAVE evidence:
+
+![WAVE Accessibility Results](screenshots/wave.png)
+
+## 7. Technologies Used
+
+- HTML5
+- CSS3
+- CSS Grid
+- Media Queries
+- Responsive Web Design
+- GitHub Pages
+
+## 8. Conclusion
+
+This project demonstrates responsive design across mobile, tablet, and large-screen devices, CSS styling, accessibility testing, reduced motion support, and dark mode.
