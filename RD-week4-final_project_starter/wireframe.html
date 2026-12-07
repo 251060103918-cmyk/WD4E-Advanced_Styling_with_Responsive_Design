@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover Vietnam - Wireframe</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.view {
+    border: 2px solid black;
+    padding: 15px;
+    margin: 30px auto;
+}
+
+header, nav, main, footer, section, article {
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hero {
+    border: 1px dashed black;
+    padding: 30px 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.image {
+    border: 1px dashed black;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.description {
+    border: 1px solid black;
+    padding: 15px;
+    margin-top: 8px;
+}
+
+/* Mobile view */
+.mobile {
+    max-width: 375px;
+}
+
+/* Desktop view */
+.desktop {
+    max-width: 1000px;
+}
+
+@media (min-width: 700px) {
+    .desktop .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .desktop .hero {
+        padding: 60px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>DISCOVER VIETNAM</h1>
+<p style="text-align:center">
+    Website Design Wireframes
+</p>
+
+<!-- MOBILE VIEW -->
+<div class="view mobile">
+
+<h2>1. MOBILE VIEW</h2>
+
+<header>
+    <h3>LOGO</h3>
+    <p>Discover Vietnam</p>
+</header>
+
+<nav>
+    <span>Home</span>
+    <span>Destinations</span>
+    <span>About</span>
+    <span>Contact</span>
+</nav>
+
+<main>
+
+    <section class="hero">
+        <h3>WELCOME TO VIETNAM</h3>
+        <p>Explore the beauty of Vietnam</p>
+        <p>[ Explore Button ]</p>
+    </section>
+
+    <h3>POPULAR DESTINATIONS</h3>
+
+    <div class="grid">
+
+        <article>
+            <div class="image">[ Image ]</div>
+            <div class="description">
+                <h4>Ha Long Bay</h4>
+                <p>Destination description</p>
+            </div>
+        </article>
+
+        <article>
+            <div class="image">[ Image ]</div>
+            <div class="description">
+                <h4>Hoi An</h4>
+                <p>Destination description</p>
+            </div>
+        </article>
+
+        <article>
+            <div class="image">[ Image ]</div>
+            <div class="description">
+                <h4>Da Nang</h4>
+                <p>Destination description</p>
+            </div>
+        </article>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>Footer - Contact Information</p>
+</footer>
+
+</div>
+
+
+<!-- DESKTOP VIEW -->
+<div class="view desktop">
+
+<h2>2. DESKTOP VIEW</h2>
+
+<header>
+    <h3>LOGO - DISCOVER VIETNAM</h3>
+</header>
+
+<nav>
+    <span>Home</span>
+    <span>Destinations</span>
+    <span>About Vietnam</span>
+    <span>Contact</span>
+</nav>
+
+<main>
+
+    <section class="hero">
+        <h3>WELCOME TO VIETNAM</h3>
+        <p>Discover famous destinations and beautiful landscapes</p>
+        <p>[ Explore Now Button ]</p>
+    </section>
+
+    <h3>POPULAR DESTINATIONS</h3>
+
+    <div class="grid">
+
+        <article>
+            <div class="image">[ Image ]</div>
+            <div class="description">
+                <h4>Ha Long Bay</h4>
+                <p>Destination description</p>
+            </div>
+        </article>
+
+        <article>
+            <div class="image">[ Image ]</div>
+            <div class="description">
+                <h4>Hoi An</h4>
+                <p>Destination description</p>
+            </div>
+        </article>
+
+        <article>
+            <div class="image">[ Image ]</div>
+            <div class="description">
+                <h4>Da Nang</h4>
+                <p>Destination description</p>
+            </div>
+        </article>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>Footer - Contact Information - Copyright</p>
+</footer>
+
+</div>
+
+</body>
+</html>
