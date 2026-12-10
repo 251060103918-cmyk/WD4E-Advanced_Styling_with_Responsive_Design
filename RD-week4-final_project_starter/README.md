@@ -1,10 +1,10 @@
-# Discover Vietnam – Responsive Website Showcase
+# Discover Vietnam – Responsive Website
 
 ## 1. Project Description
 
-Discover Vietnam is a responsive website showcasing beautiful landscapes and tourist destinations in Vietnam.
+Discover Vietnam is a responsive website that introduces famous tourist destinations, beautiful landscapes, and cultural attractions in Vietnam.
 
-The website features a photo gallery with images and captions. It was created as the final project for the Advanced Styling with Responsive Design course.
+The website is designed to provide a user-friendly experience across mobile phones, tablets, and desktop computers.
 
 ## 2. Live Website
 
@@ -12,77 +12,59 @@ The website features a photo gallery with images and captions. It was created as
 
 ## 3. Responsive Design
 
-The website adapts to different screen sizes using CSS Grid and media queries.
+The website supports three different screen sizes:
 
-- **Mobile:** One-column layout.
-- **Tablet (772px and above):** Two-column layout with circular figures.
-- **Large Screen (992px and above):** Responsive grid layout with every third figure spanning two columns.
+- **Mobile View:** A single-column layout for small screens.
+- **Tablet View (772px and above):** A two-column grid layout with circular images. The last figure spans both columns.
+- **Large Screen View (992px and above):** Every third figure spans two columns, and images have square corners.
 
-### Mobile View
+### Responsive Screenshots
 
 ![Mobile View](screenshots/mobile.png)
 
-### Tablet View
-
 ![Tablet View](screenshots/tablet.png)
-
-### Large Screen View
 
 ![Desktop View](screenshots/desktop.png)
 
-## 4. W3C HTML Validation
+## 4. W3C Validation
 
-The website was checked using the W3C Nu HTML Checker.
+The HTML code was checked using the W3C Markup Validation Service.
 
-**Validation Result: 0 errors and 0 warnings.**
+**Result:** No errors or warnings.
 
-![W3C Validator Results](screenshots/validator.png)
+![W3C Validator](screenshots/validator.png)
 
 ## 5. CSS Styling
 
-The website is styled using CSS, including:
+The website uses an external CSS stylesheet.
 
-- CSS Grid
-- Media Queries
-- Responsive layouts
-- Image styling
-- Background and text styling
-- Layout adjustments for different screen sizes
+[View CSS File](css/style.css)
 
-**Stylesheet:** [View CSS file](css/style.css)
+The CSS includes:
+- Responsive layouts using media queries.
+- Grid layout for destination images.
+- Styling for headings, navigation, and content.
+- Dark mode support.
+- Reduced motion support.
 
 ## 6. Four Additional Features
 
-### Feature 1 – Tablet Layout
+1. **Tablet Layout:** A two-column grid layout for tablet screens.
+2. **Large Screen Layout:** Special grid positioning for every third figure on large screens.
+3. **Reduced Motion Support:** Respects the user's `prefers-reduced-motion` preference.
+4. **Dark Mode:** Supports the user's preferred color scheme.
 
-At screen widths of 772px and above, the website changes to a two-column grid layout. Figures become circular.
+## 7. WAVE Accessibility Evaluation
 
-### Feature 2 – Large Screen Layout
+The website was also checked using the WAVE accessibility evaluation tool.
 
-At screen widths of 992px and above, the layout adjusts for larger screens. Every third figure spans two columns, and rounded corners are removed.
-
-### Feature 3 – Reduced Motion Support
-
-The website supports the `prefers-reduced-motion` setting to reduce motion for users who prefer reduced animation.
-
-### Feature 4 – Dark Mode
-
-The website supports dark color schemes. Backgrounds become darker, text becomes lighter, and borders are adjusted for better readability.
-
-## 7. Accessibility Testing – WAVE
-
-The website was tested using the WAVE Web Accessibility Evaluation Tool.
-
-**Results shown in the WAVE report:**
-
+**Reported results:**
 - 0 Errors
 - 0 Contrast Errors
 - 0 Alerts
-- 21 Features
-- 4 Structure
 - AIM Score: 10/10
 
-![WAVE Accessibility Results](screenshots/wave.png)
+![WAVE Accessibility Report](screenshots/wave.png)
 
 ## 8. Technologies Used
 
@@ -90,11 +72,8 @@ The website was tested using the WAVE Web Accessibility Evaluation Tool.
 - CSS3
 - CSS Grid
 - Media Queries
-- Responsive Web Design
 - GitHub Pages
-- W3C HTML Validator
-- WAVE Accessibility Checker
 
 ## 9. Conclusion
 
-This project demonstrates responsive web design across mobile, tablet, and large-screen devices. It also includes CSS styling, media queries, reduced motion support, dark mode, and accessibility testing.
+Discover Vietnam demonstrates responsive web design principles and provides a consistent browsing experience across different devices. The project also includes accessibility considerations, dark mode, and reduced motion support.
