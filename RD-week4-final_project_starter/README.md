@@ -1,79 +1,40 @@
 # Discover Vietnam – Responsive Website
 
-## 1. Project Description
+## 1. Project Overview
+Discover Vietnam is a responsive website introducing famous tourist destinations, beautiful landscapes, and cultural attractions in Vietnam.
 
-Discover Vietnam is a responsive website that introduces famous tourist destinations, beautiful landscapes, and cultural attractions in Vietnam.
+The website is designed to provide visitors with an attractive and user-friendly experience on mobile phones, tablets, and desktop computers.
 
-The website is designed to provide a user-friendly experience across mobile phones, tablets, and desktop computers.
-
-## 2. Live Website
-
-[Visit Discover Vietnam](https://251060103918-cmyk.github.io/WD4E-Advanced_Styling_with_Responsive_Design/RD-week4-final_project_starter/)
+## 2. Changes Made to the Original Template
+I customized the original starter template by:
+- Replacing the original placeholder images with images of Vietnamese destinations.
+- Rewriting the original placeholder paragraphs with information about Vietnam.
+- Updating the page title, headings, image descriptions, and alternative text.
+- Modifying the CSS to create a consistent visual design.
+- Improving the layout for different screen sizes.
+- Keeping the Skip to Top navigation link for accessibility.
 
 ## 3. Responsive Design
-
 The website supports three different screen sizes:
 
-- **Mobile View:** A single-column layout for small screens.
-- **Tablet View (772px and above):** A two-column grid layout with circular images. The last figure spans both columns.
-- **Large Screen View (992px and above):** Every third figure spans two columns, and images have square corners.
+- **Mobile (below 772px):** A single-column layout.
+- **Tablet (772px and above):** A two-column grid layout with circular images.
+- **Large screens (992px and above):** A wider grid layout with every third figure spanning two columns.
 
-### Responsive Screenshots
+The website also includes support for reduced-motion preferences and different color schemes.
 
-![Mobile View](screenshots/mobile.png)
+## 4. CSS Styling
+I customized the CSS stylesheet to control the layout, typography, colors, spacing, images, and responsive behavior using media queries.
 
-![Tablet View](screenshots/tablet.png)
+## 5. Accessibility and Validation
+I used the W3C HTML Validator to check the HTML structure and identify potential errors. I also included alternative text for images and maintained the Skip to Top link.
 
-![Desktop View](screenshots/desktop.png)
+## 6. Additional Features
+The project includes four additional features:
+1. A navigation link that allows users to quickly return to the top of the page.
+2. Responsive image galleries and grid layouts.
+3. Support for reduced-motion preferences.
+4. Support for light and dark color schemes.
 
-## 4. W3C Validation
-
-The HTML code was checked using the W3C Markup Validation Service.
-
-**Result:** No errors or warnings.
-
-![W3C Validator](screenshots/validator.png)
-
-## 5. CSS Styling
-
-The website uses an external CSS stylesheet.
-
-[View CSS File](css/style.css)
-
-The CSS includes:
-- Responsive layouts using media queries.
-- Grid layout for destination images.
-- Styling for headings, navigation, and content.
-- Dark mode support.
-- Reduced motion support.
-
-## 6. Four Additional Features
-
-1. **Tablet Layout:** A two-column grid layout for tablet screens.
-2. **Large Screen Layout:** Special grid positioning for every third figure on large screens.
-3. **Reduced Motion Support:** Respects the user's `prefers-reduced-motion` preference.
-4. **Dark Mode:** Supports the user's preferred color scheme.
-
-## 7. WAVE Accessibility Evaluation
-
-The website was also checked using the WAVE accessibility evaluation tool.
-
-**Reported results:**
-- 0 Errors
-- 0 Contrast Errors
-- 0 Alerts
-- AIM Score: 10/10
-
-![WAVE Accessibility Report](screenshots/wave.png)
-
-## 8. Technologies Used
-
-- HTML5
-- CSS3
-- CSS Grid
-- Media Queries
-- GitHub Pages
-
-## 9. Conclusion
-
-Discover Vietnam demonstrates responsive web design principles and provides a consistent browsing experience across different devices. The project also includes accessibility considerations, dark mode, and reduced motion support.
+## 7. Website Link
+https://251060103918-cmyk.github.io/WD4E-Advanced_Styling_with_Responsive_Design/RD-week4-final_project_starter/
